@@ -28,7 +28,7 @@ This project focuses on analyzing sales data and building an interactive Excel d
 
 ## Dashboard Preview
 
-Vrinda Store Dashboard.png
+![Vrinda Store Dashboard](<Vrinda Store Dashboard.png>)
 
 ## Project Files
 - `Excel_Sales_Dashboard.xlsx` – Interactive Excel dashboard.
